@@ -1,16 +1,36 @@
-## Hi there 👋
+<p align="center"><img src="./assets/banner.svg" alt="Beyond Prompt Lab — Exploring intelligence beyond the prompt" width="100%"></p>
 
-<!--
-**beyondpromptlab/beyondpromptlab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Beyond conventional AI interactions.
 
-Here are some ideas to get you started:
+Beyond Prompt Lab is an independent AI research and experimentation lab exploring emerging architectures, model behaviour and unconventional engineering ideas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+The focus is on understanding how intelligent systems work, where they fail, and how they can be made more effective.
+
+## 01 / Research interests
+
+| Research area | Focus |
+| --- | --- |
+| Context Engineering | Context selection, compression and reuse |
+| Agent Intelligence | Reasoning, tool use and orchestration |
+| Model Behaviour | Reliability, limitations and decision-making |
+| Evaluation Systems | Reproducible benchmarks and quality measurement |
+| Memory Architectures | Persistent knowledge and retrieval |
+| AI Efficiency | Token consumption, latency and computational trade-offs |
+
+## 02 / Research methodology
+
+```text
+QUESTION → EXPERIMENT → VALIDATE → SHARE
+```
+
+Explore hypotheses, build focused prototypes, measure outcomes and document both successes and failures.
+
+## 03 / Open research
+
+This space is intended for experimental libraries, research notes, benchmarks and proof-of-concept implementations.
+
+[Explore repositories](https://github.com/beyondpromptlab?tab=repositories)
+
+---
+
+**Curiosity over convention. Evidence over assumptions.**
