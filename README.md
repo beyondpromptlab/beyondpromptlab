@@ -27,9 +27,9 @@ Explore hypotheses, build focused prototypes, measure outcomes and document both
 
 ## 03 / Open research
 
-This space is intended for experimental libraries, research notes, benchmarks and proof-of-concept implementations.
+Explore open-source engineering projects, experimental libraries and tools in agent intelligence, context engineering and memory systems.
 
-[Explore repositories](https://github.com/beyondpromptlab?tab=repositories)
+[Explore Agent Lyra Labs →](https://github.com/agentlyra-labs)
 
 ---
 
